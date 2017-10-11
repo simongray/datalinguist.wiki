@@ -1,2 +1,9 @@
-# Links worth going back to
+This is the Wiki for corenlp-clj, a wrapper for Stanford CoreNLP written in idiomatic Clojure.
+
+# Mission
+Stanford CoreNLP is a rather clunky design with lots of cruft built up over the years, but it is nevertheless a powerful tool for Natural Language Programming. This library seeks to apply a lighter and more functional style to its API design, while still retaining direct use of the data structures found in the Java version. The design is  inspired in particular by Rich Hickey's philosophy of [Simple Made Easy](https://www.infoq.com/presentations/Simple-Made-Easy).
+
+A secondary goal of the project is to provide sensible documentation for newcomers to NLP. Stanford CoreNLP is not a beginner-friendly tool, but corenlp-clj aims to be just that while still remaining powerful.
+
+# Links worth checking out
 * https://stanfordnlp.github.io/CoreNLP/other-languages.html

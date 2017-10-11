@@ -1,6 +1,8 @@
 # How to use a CoreNLP pipeline
 The standard way to use CoreNLP is to set up a pipeline of [annotators](https://stanfordnlp.github.io/CoreNLP/annotators.html) with the functionality that you require. In [corenlp-clj.core](https://github.com/simongray/corenlp-clj/blob/master/src/corenlp_clj/core.clj) we find ````pipeline````, which is a higher-order function that returns an _annotating_ function. This returned function can annotate text using the specified pipeline setup.
 
+Please note that ````prerequisites```` simply creates a string of annotator dependencies based on the annotators specified.
+
 ````clojure
 ;; options for setting up a new pipeline
 (def opts {"annotators" (prerequisites ["depparse" "lemma" "ner"])}))

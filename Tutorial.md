@@ -21,4 +21,4 @@ The annotating function (here named ````nlp````) then forms the first step in a 
      pos)
 ````
 
-This example returns the Part-Of-Speech (POS) tags for every words of both sentences: ````(("DT" "VBZ" "DT" "NN" "NN" ".") ("DT" "VBZ" "DT" "."))````. The POS tags are further delimited by separate seqs, one for each sentence. Omitting ````sentences```` from the chain would return a single seq containing all of the POS tags. Removing ````pos```` at the end returns the word tokens (represented as CoreLabels) and also divided into separate sentences. Removing both results in a single seq of word tokens.
+This example returns the Part-Of-Speech (POS) tags for every word of both sentences: ````(("DT" "VBZ" "DT" "NN" "NN" ".") ("DT" "VBZ" "DT" "."))````. The POS tags are further delimited by separate seqs, one for each sentence. Omitting ````sentences```` from the chain would return a single seq containing all of the POS tags. Removing ````pos```` at the end returns the word tokens (represented as CoreLabels) and also divided into separate sentences. Removing both results in a single seq of word tokens.

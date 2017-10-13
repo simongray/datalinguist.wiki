@@ -22,6 +22,12 @@ A secondary goal of the project is to provide sensible documentation for newcome
 ````
 Check out the [dependency graph that was generated](https://raw.githubusercontent.com/simongray/corenlp-clj/master/doc/graphviz_example.png) in this short example. For an introduction to corenlp-clj, please refer to the [tutorial](Tutorial)!
 
+# API design
+## Function naming
+As a general rule function names reflect the output of the function, e.g. ````pos```` outputs a part-of-speech, ````text```` outputs some text, ````dependency-graph```` outputs a dependency graph, and ````sentences```` outputs a seq of sentences.
+
+The output of function whose names end with an **s** will typically have seqable output. In the case of chaining ````annotation```` functions together this does not matter, as seqable function outputs are mapped automatically by the next function in the chain. This principle results in conceptually clear code from the input to the output. The dimensionality of the final array can be gauged by counting how many function names are in plural.
+
 # Current goal
 The development of this library is driven right now by my own needs for sensible implementations of CoreNLP functionality related to parts-of-speech and dependency graphs in Chinese. The base pipeline is ready for any kind of annotation work -- all of which can be accessed using a set of common functions -- and I'm working on implementing specific functionality in the semgraph package at the moment.
 

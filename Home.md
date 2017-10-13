@@ -17,7 +17,7 @@ A secondary goal of the project is to provide sensible documentation for newcome
 (view (->> "The dependencies of this sentence have been visualised using Graphviz."
            nlp
            sentences
-           dependencies
+           dependency-graph
            first))
 ````
 Check out the [dependency graph that was generated](https://raw.githubusercontent.com/simongray/corenlp-clj/master/doc/graphviz_example.png) in this short example. For an introduction to corenlp-clj, please refer to the [tutorial](Tutorial)!

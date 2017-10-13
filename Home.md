@@ -26,6 +26,8 @@ Check out the [dependency graph that was generated](https://raw.githubuserconten
 ## Function naming
 As a general rule function names reflect the output of the function, e.g. ````pos```` outputs a part-of-speech, ````text```` outputs some text, ````dependency-graph```` outputs a dependency graph, and ````sentences```` outputs a seq of sentences.
 
+Unnecessary annotations and method names from Stanford CoreNLP that shadow others have _not_ been re-implemented in corenlp-clj, e.g. ````value```` or ````word```` would retrieve the same annotation as ````text```` when applied to tokens.
+
 The output of functions whose names end with an **s** will typically have seqable output. In the case of chaining ````annotation```` functions together this does not matter, as seqable function outputs are mapped automatically by the next function in the chain. This principle results in conceptually clear code from the input to the output. The dimensionality of the final array can be gauged by counting how many function names are in plural.
 
 # Current goal

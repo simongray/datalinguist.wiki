@@ -34,5 +34,6 @@ The output of functions whose names end with an **s** will typically have seqabl
 The development of this library is driven right now by my own needs for sensible implementations of CoreNLP functionality related to parts-of-speech and dependency graphs in Chinese. The base pipeline is ready for any kind of annotation work -- all of which can be accessed using a set of common functions -- and I'm working on implementing specific functionality in the semgraph package at the moment.
 
 # Links worth checking out
+* Stanford CoreNLP API guide: https://stanfordnlp.github.io/CoreNLP/api.html
 * CoreNLP in the browser (including semgrex): http://corenlp.run/
-* Languages bindings: https://stanfordnlp.github.io/CoreNLP/other-languages.html
+* Language bindings: https://stanfordnlp.github.io/CoreNLP/other-languages.html

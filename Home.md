@@ -9,7 +9,7 @@ A secondary goal of the project is to provide sensible documentation for newcome
 ````clojure
 (ns example-project.core
   (:require [corenlp-clj.core :refer [pipeline prerequisites]]
-            [corenlp-clj.annotations :refer [sentences dependencies]]
+            [corenlp-clj.annotations :refer [sentences dependency-graph]]
             [corenlp-clj.loom.io :refer [view]]))
 
 (def nlp (pipeline {"annotators" (prerequisites "depparse")}))

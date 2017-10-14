@@ -7,4 +7,5 @@
 
 # Terms
 * Textual entailment: https://en.wikipedia.org/wiki/Textual_entailment
+    * text (t) and hypothesis (h)
 * Alignment: ....

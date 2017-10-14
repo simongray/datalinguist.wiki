@@ -24,7 +24,7 @@ Check out the [dependency graph that was generated](https://raw.githubuserconten
 
 # API design
 ## Function naming
-As a general rule function names reflect the output of the function, e.g. ````pos```` outputs a part-of-speech, ````text```` outputs some text, ````dependency-graph```` outputs a dependency graph, and ````sentences```` outputs a seq of sentences.
+As a general rule, the names of annotation retrieval function reflect the output of said function, e.g. ````pos```` outputs a part-of-speech, ````text```` outputs some text, ````dependency-graph```` outputs a dependency graph, and ````sentences```` outputs a seq of sentences.
 
 Unnecessary annotations and method names from Stanford CoreNLP that shadow others have _not_ been re-implemented in corenlp-clj, e.g. ````value```` or ````word```` would retrieve the same annotation as ````text```` when applied to tokens.
 
